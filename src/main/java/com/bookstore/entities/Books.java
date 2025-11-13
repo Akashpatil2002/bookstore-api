@@ -27,7 +27,7 @@ public class Books {
     private String author;
 
     @Column(name = "isbn", unique = true, length = 13)
-    private String isbn;		// International Standard Book Number
+    private String isbn;
 
     @Column(name = "publication_date")
     private LocalDate publicationDate;
@@ -41,4 +41,7 @@ public class Books {
     @Lob
     @Column(name = "book_cover_image", columnDefinition = "LONGBLOB")
     private byte[] bookCoverImage;
+
+    @Transient
+    private String bookCoverImageBase64; // For receiving Base64 image from JSON
 }

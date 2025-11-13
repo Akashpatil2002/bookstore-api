@@ -10,5 +10,4 @@ public class BookStoreApiApplication {
 		SpringApplication.run(BookStoreApiApplication.class, args);
 		System.out.println("Spring Boot is Started...!");
 	}
-
 }
